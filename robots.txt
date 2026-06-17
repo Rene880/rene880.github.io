@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rene880.github.io/raziel-ledger/sitemap.xml
+Sitemap: https://rene880.github.io/sitemap.xml
